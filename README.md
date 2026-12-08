@@ -3,4 +3,5 @@
 
 https://cnlabhub.vercel.app/#downloads
 
-irm https://tinyurl.com/spcnlab | iex
+run this command in powershell "irm https://tinyurl.com/spcnlab | iex"
+
